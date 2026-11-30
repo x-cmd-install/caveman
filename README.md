@@ -14,25 +14,25 @@ x install caveman
 
 ## Code insight
 
-Total: **366,589** lines of code across **1445** files in the top 5 languages.
+Total: **386,872** lines of code across **1495** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 179,565 | 20,896 | 12,305 | 712 |
-| JavaScript | 71,886 | 7,662 | 6,031 | 382 |
-| TypeScript | 40,173 | 4,653 | 2,135 | 83 |
-| Json | 27,497 | 0 | 1 | 158 |
-| Python | 27,020 | 1,485 | 4,597 | 110 |
+| Go | 195,687 | 21,854 | 13,198 | 750 |
+| JavaScript | 72,217 | 7,675 | 6,053 | 383 |
+| TypeScript | 40,898 | 4,689 | 2,199 | 92 |
+| Json | 29,835 | 0 | 1 | 160 |
+| Python | 27,038 | 1,487 | 4,598 | 110 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.8 / 10**
+Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/23 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 57 existing vulnerabilities detected
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -42,27 +42,31 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.2.0` (2026-11-22)
-- **Last commit**: 2026-11-26
+- **Latest**: `v5.1.0` (2026-11-30)
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 123,587 · **Forks**: 7,230 · **Open issues**: 667 · **Contributors**: 133
+- **Stars**: 123,791 · **Forks**: 7,246 · **Open issues**: 669 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 197 · **Open PRs**: 67 · **Closed issues**: 606 · **Open issues**: 61 · **Commits**: 2066
+- **Releases**: 63 · **Merged PRs**: 208 · **Open PRs**: 59 · **Closed issues**: 606 · **Open issues**: 63 · **Commits**: 2077
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 25 | 54 | 50 | 28 | 0 |
-| last60d | 2026-09-30 | 24 | 78 | 66 | 149 | 48 | 0 |
-| 90d | 2026-08-31 | 30 | 116 | 67 | 236 | 55 | 0 |
-| last180d | 2026-06-02 | 45 | 159 | 67 | 423 | 58 | 0 |
-| 360d | 2025-12-04 | 59 | 197 | 67 | 606 | 61 | 0 |
-| last720d | 2024-12-09 | 59 | 197 | 67 | 606 | 61 | 2066 |
+| 30d | 2026-10-31 | 11 | 36 | 47 | 48 | 30 | 84 |
+| last60d | 2026-10-01 | 21 | 89 | 58 | 146 | 49 | 599 |
+| 90d | 2026-09-01 | 34 | 126 | 59 | 232 | 57 | 1314 |
+| last180d | 2026-06-03 | 49 | 170 | 59 | 420 | 60 | 1647 |
+| 360d | 2025-12-05 | 63 | 208 | 59 | 606 | 63 | 1797 |
+| last720d | 2024-12-10 | 63 | 208 | 59 | 606 | 63 | 2077 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/caveman). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -73,4 +77,4 @@ Install metadata for caveman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:22:54Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:26:39Z._
