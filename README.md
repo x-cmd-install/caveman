@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 124,970 · **Forks**: 7,324 · **Open issues**: 681 · **Contributors**: 133
+- **Stars**: 125,124 · **Forks**: 7,339 · **Open issues**: 681 · **Contributors**: 133
 
 ## Totals (cumulative)
 
@@ -57,12 +57,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 11 | 34 | 58 | 29 | 42 | 85 |
-| last60d | 2026-10-06 | 19 | 73 | 67 | 129 | 61 | 600 |
-| 90d | 2026-09-06 | 30 | 118 | 68 | 203 | 69 | 1315 |
-| last180d | 2026-06-08 | 49 | 170 | 68 | 416 | 71 | 1648 |
-| 360d | 2025-12-10 | 63 | 209 | 68 | 607 | 74 | 1798 |
-| last720d | 2024-12-15 | 63 | 209 | 68 | 607 | 74 | 2078 |
+| 30d | 2026-11-06 | 11 | 23 | 58 | 19 | 41 | 0 |
+| last60d | 2026-10-07 | 19 | 72 | 67 | 122 | 59 | 0 |
+| 90d | 2026-09-07 | 30 | 117 | 68 | 201 | 69 | 0 |
+| last180d | 2026-06-09 | 49 | 170 | 68 | 416 | 71 | 0 |
+| 360d | 2025-12-11 | 63 | 209 | 68 | 607 | 74 | 0 |
+| last720d | 2024-12-16 | 63 | 209 | 68 | 607 | 74 | 2078 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/caveman). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -73,4 +77,4 @@ Install metadata for caveman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:47:34Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:29:30Z._
