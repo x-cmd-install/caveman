@@ -47,26 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 127,526 · **Forks**: 7,481 · **Open issues**: 694 · **Contributors**: 133
+- **Stars**: 127,692 · **Forks**: 7,497 · **Open issues**: 696 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 211 · **Open PRs**: 96 · **Closed issues**: 607 · **Open issues**: 87 · **Commits**: 2080
+- **Releases**: 63 · **Merged PRs**: 211 · **Open PRs**: 104 · **Closed issues**: 607 · **Open issues**: 89 · **Commits**: 2080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 7 | 18 | 70 | 4 | 46 | 27 |
-| last60d | 2026-10-20 | 12 | 45 | 91 | 87 | 60 | 201 |
-| 90d | 2026-09-20 | 28 | 103 | 96 | 173 | 77 | 1160 |
-| last180d | 2026-06-22 | 48 | 169 | 96 | 391 | 84 | 1637 |
-| 360d | 2025-12-24 | 63 | 211 | 96 | 607 | 87 | 1800 |
-| last720d | 2024-12-29 | 63 | 211 | 96 | 607 | 87 | 2080 |
-
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/caveman). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+| 30d | 2026-11-20 | 7 | 18 | 76 | 4 | 48 | 27 |
+| last60d | 2026-10-21 | 12 | 45 | 99 | 86 | 62 | 201 |
+| 90d | 2026-09-21 | 28 | 102 | 104 | 165 | 78 | 1160 |
+| last180d | 2026-06-23 | 48 | 169 | 104 | 387 | 86 | 1637 |
+| 360d | 2025-12-25 | 63 | 211 | 104 | 607 | 89 | 1800 |
+| last720d | 2024-12-30 | 63 | 211 | 104 | 607 | 89 | 2080 |
 
 ## Improve this data
 
@@ -77,4 +73,4 @@ Install metadata for caveman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:58:14Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:29Z._
