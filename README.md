@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 67 existing vulnerabilities detected
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 127,905 · **Forks**: 7,504 · **Open issues**: 696 · **Contributors**: 133
+- **Stars**: 128,141 · **Forks**: 7,517 · **Open issues**: 696 · **Contributors**: 133
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 7 | 18 | 78 | 3 | 48 | 14 |
-| last60d | 2026-10-22 | 12 | 45 | 101 | 79 | 62 | 136 |
-| 90d | 2026-09-22 | 28 | 101 | 106 | 163 | 78 | 1058 |
-| last180d | 2026-06-24 | 48 | 169 | 106 | 385 | 86 | 1636 |
-| 360d | 2025-12-26 | 63 | 211 | 106 | 607 | 89 | 1800 |
-| last720d | 2024-12-31 | 63 | 211 | 106 | 607 | 89 | 2080 |
+| 30d | 2026-11-22 | 7 | 16 | 78 | 1 | 48 | 14 |
+| last60d | 2026-10-23 | 12 | 45 | 101 | 70 | 62 | 136 |
+| 90d | 2026-09-23 | 28 | 101 | 106 | 162 | 77 | 1058 |
+| last180d | 2026-06-25 | 48 | 169 | 106 | 382 | 85 | 1636 |
+| 360d | 2025-12-27 | 63 | 211 | 106 | 607 | 89 | 1800 |
+| last720d | 2025-01-01 | 63 | 211 | 106 | 607 | 89 | 2080 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for caveman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:11:23Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:15:55Z._
