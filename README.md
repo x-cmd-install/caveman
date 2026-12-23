@@ -14,7 +14,7 @@ x install caveman
 
 ## Code insight
 
-Total: **387,203** lines of code across **1495** files in the top 5 languages.
+Total: **387,087** lines of code across **1495** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.1.0` (2026-11-30)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 128,141 · **Forks**: 7,517 · **Open issues**: 696 · **Contributors**: 133
+- **Stars**: 128,316 · **Forks**: 7,525 · **Open issues**: 696 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 211 · **Open PRs**: 106 · **Closed issues**: 607 · **Open issues**: 89 · **Commits**: 2080
+- **Releases**: 63 · **Merged PRs**: 212 · **Open PRs**: 109 · **Closed issues**: 607 · **Open issues**: 89 · **Commits**: 2081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 7 | 16 | 78 | 1 | 48 | 14 |
-| last60d | 2026-10-23 | 12 | 45 | 101 | 70 | 62 | 136 |
-| 90d | 2026-09-23 | 28 | 101 | 106 | 162 | 77 | 1058 |
-| last180d | 2026-06-25 | 48 | 169 | 106 | 382 | 85 | 1636 |
-| 360d | 2025-12-27 | 63 | 211 | 106 | 607 | 89 | 1800 |
-| last720d | 2025-01-01 | 63 | 211 | 106 | 607 | 89 | 2080 |
+| 30d | 2026-11-23 | 4 | 16 | 75 | 0 | 41 | 15 |
+| last60d | 2026-10-24 | 11 | 43 | 104 | 65 | 61 | 137 |
+| 90d | 2026-09-24 | 28 | 102 | 109 | 160 | 77 | 1059 |
+| last180d | 2026-06-26 | 48 | 170 | 109 | 380 | 85 | 1637 |
+| 360d | 2025-12-28 | 63 | 212 | 109 | 607 | 89 | 1801 |
+| last720d | 2025-01-02 | 63 | 212 | 109 | 607 | 89 | 2081 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for caveman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:15:55Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:28:25Z._
