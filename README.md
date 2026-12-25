@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 128,492 · **Forks**: 7,527 · **Open issues**: 699 · **Contributors**: 133
+- **Stars**: 128,642 · **Forks**: 7,527 · **Open issues**: 700 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 212 · **Open PRs**: 115 · **Closed issues**: 607 · **Open issues**: 92 · **Commits**: 2081
+- **Releases**: 63 · **Merged PRs**: 212 · **Open PRs**: 117 · **Closed issues**: 607 · **Open issues**: 93 · **Commits**: 2081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 4 | 16 | 82 | 0 | 38 | 15 |
-| last60d | 2026-10-25 | 11 | 41 | 107 | 62 | 63 | 137 |
-| 90d | 2026-09-25 | 28 | 101 | 115 | 157 | 80 | 1059 |
-| last180d | 2026-06-27 | 48 | 170 | 115 | 380 | 88 | 1637 |
-| 360d | 2025-12-29 | 63 | 212 | 115 | 607 | 92 | 1801 |
-| last720d | 2025-01-03 | 63 | 212 | 115 | 607 | 92 | 2081 |
+| 30d | 2026-11-25 | 4 | 16 | 80 | 0 | 39 | 15 |
+| last60d | 2026-10-26 | 11 | 41 | 109 | 57 | 63 | 137 |
+| 90d | 2026-09-26 | 28 | 100 | 117 | 156 | 81 | 1059 |
+| last180d | 2026-06-28 | 48 | 170 | 117 | 380 | 89 | 1637 |
+| 360d | 2025-12-30 | 63 | 212 | 117 | 607 | 93 | 1801 |
+| last720d | 2025-01-04 | 63 | 212 | 117 | 607 | 93 | 2081 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for caveman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:37:59Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:50:33Z._
