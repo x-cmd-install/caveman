@@ -32,7 +32,7 @@ x install caveman
 
 - **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 70 existing vulnerabilities detected
 
 ## 源代码
 
@@ -47,22 +47,22 @@ x install caveman
 
 ## 流行度
 
-- **Star**: 128,928 · **Fork**: 7,552 · **开放 issue**: 700 · **贡献者**: 132
+- **Star**: 129,093 · **Fork**: 7,551 · **开放 issue**: 702 · **贡献者**: 132
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 210 · **开放 PR**: 120 · **已关闭 issue**: 607 · **开放 issue**: 93 · **提交数**: 2081
+- **发布数**: 63 · **已合并 PR**: 210 · **开放 PR**: 124 · **已关闭 issue**: 607 · **开放 issue**: 95 · **提交数**: 2081
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 15 | 76 | 0 | 36 | 15 |
-| last60d | 2026-10-28 | 11 | 41 | 112 | 55 | 62 | 137 |
-| 90d | 2026-09-28 | 28 | 100 | 120 | 153 | 81 | 1059 |
-| last180d | 2026-06-30 | 48 | 168 | 120 | 379 | 89 | 1635 |
-| 360d | 2026-01-01 | 63 | 210 | 120 | 607 | 93 | 1799 |
-| last720d | 2025-01-06 | 63 | 210 | 120 | 607 | 93 | 2081 |
+| 30d | 2026-11-28 | 4 | 15 | 79 | 0 | 35 | 4 |
+| last60d | 2026-10-29 | 11 | 40 | 115 | 52 | 63 | 98 |
+| 90d | 2026-09-29 | 28 | 100 | 124 | 153 | 83 | 930 |
+| last180d | 2026-07-01 | 48 | 167 | 124 | 375 | 91 | 1607 |
+| 360d | 2026-01-02 | 63 | 210 | 124 | 607 | 95 | 1799 |
+| last720d | 2025-01-07 | 63 | 210 | 124 | 607 | 95 | 2081 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ caveman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:22:13Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:17:35Z._

@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 70 existing vulnerabilities detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 128,928 · **Forks**: 7,552 · **Open issues**: 700 · **Contributors**: 132
+- **Stars**: 129,093 · **Forks**: 7,551 · **Open issues**: 702 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 210 · **Open PRs**: 120 · **Closed issues**: 607 · **Open issues**: 93 · **Commits**: 2081
+- **Releases**: 63 · **Merged PRs**: 210 · **Open PRs**: 124 · **Closed issues**: 607 · **Open issues**: 95 · **Commits**: 2081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 15 | 76 | 0 | 36 | 15 |
-| last60d | 2026-10-28 | 11 | 41 | 112 | 55 | 62 | 137 |
-| 90d | 2026-09-28 | 28 | 100 | 120 | 153 | 81 | 1059 |
-| last180d | 2026-06-30 | 48 | 168 | 120 | 379 | 89 | 1635 |
-| 360d | 2026-01-01 | 63 | 210 | 120 | 607 | 93 | 1799 |
-| last720d | 2025-01-06 | 63 | 210 | 120 | 607 | 93 | 2081 |
+| 30d | 2026-11-28 | 4 | 15 | 79 | 0 | 35 | 4 |
+| last60d | 2026-10-29 | 11 | 40 | 115 | 52 | 63 | 98 |
+| 90d | 2026-09-29 | 28 | 100 | 124 | 153 | 83 | 930 |
+| last180d | 2026-07-01 | 48 | 167 | 124 | 375 | 91 | 1607 |
+| 360d | 2026-01-02 | 63 | 210 | 124 | 607 | 95 | 1799 |
+| last720d | 2025-01-07 | 63 | 210 | 124 | 607 | 95 | 2081 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for caveman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:22:11Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:17:33Z._
